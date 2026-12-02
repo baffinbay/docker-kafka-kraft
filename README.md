@@ -24,7 +24,7 @@ pairs, separated by newlines and/or semicolons. They are appended to
 ```yaml
 services:
   kafka:
-    image: ghcr.io/baffinbay/docker-kafka-kraft:main-28
+    image: ghcr.io/baffinbay/docker-kafka-kraft:main-30
     environment:
       - KRAFT_EXTRA_CONFIG=group.initial.rebalance.delay.ms=0
 ```

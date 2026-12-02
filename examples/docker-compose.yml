@@ -1,6 +1,6 @@
 services:
   kafka:
-    image: ghcr.io/baffinbay/docker-kafka-kraft:main-28
+    image: ghcr.io/baffinbay/docker-kafka-kraft:main-30
     restart: always
     ports:
       - "9093:9093"

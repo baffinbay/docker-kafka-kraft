@@ -1,8 +1,8 @@
-FROM eclipse-temurin:24-alpine
+FROM eclipse-temurin:25-alpine
 
 WORKDIR /opt
 
-ARG kafkaversion=4.3.1
+ARG kafkaversion=4.4.0
 ARG scalaversion=2.13
 
 ENV KRAFT_CONTAINER_HOST_NAME=
